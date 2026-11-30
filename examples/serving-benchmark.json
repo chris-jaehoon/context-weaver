@@ -1,0 +1,15 @@
+{
+  "per_candidate": {
+    "count_calls": 203,
+    "input_admission_total": 10928,
+    "charged": 11184,
+    "completion_calls": 3
+  },
+  "final_admission": {
+    "count_calls": 4,
+    "input_admission_total": 10928,
+    "charged": 11184,
+    "completion_calls": 3
+  },
+  "count_call_reduction_fraction": 0.9802955665024631
+}

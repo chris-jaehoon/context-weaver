@@ -1,0 +1,148 @@
+{
+  "scoped": {
+    "answer": "Mock result: Task: Review architecture change impact and tests",
+    "selected_agents": [
+      "architecture",
+      "review"
+    ],
+    "skipped_agents": [],
+    "omitted_reports": [],
+    "budget": 16000,
+    "charged": 2292,
+    "over_budget": false,
+    "calls": [
+      {
+        "agent": "architecture",
+        "admitted_input": 414,
+        "output_reservation": 256,
+        "reported_input": null,
+        "reported_output": null,
+        "cached_input": null,
+        "cache_write": null,
+        "first_visible_text_ms": null,
+        "visible_span_per_output_token_ms": null,
+        "finish_reason": null,
+        "charged": 670,
+        "latency_ms": 0.007
+      },
+      {
+        "agent": "review",
+        "admitted_input": 412,
+        "output_reservation": 256,
+        "reported_input": null,
+        "reported_output": null,
+        "cached_input": null,
+        "cache_write": null,
+        "first_visible_text_ms": null,
+        "visible_span_per_output_token_ms": null,
+        "finish_reason": null,
+        "charged": 668,
+        "latency_ms": 0.028
+      },
+      {
+        "agent": "synthesis",
+        "admitted_input": 442,
+        "output_reservation": 512,
+        "reported_input": null,
+        "reported_output": null,
+        "cached_input": null,
+        "cache_write": null,
+        "first_visible_text_ms": null,
+        "visible_span_per_output_token_ms": null,
+        "finish_reason": null,
+        "charged": 954,
+        "latency_ms": 0.004
+      }
+    ],
+    "reports": {
+      "architecture": "Mock result: Task: Review architecture change impact and tests",
+      "review": "Mock result: Task: Review architecture change impact and tests"
+    },
+    "count_calls": 5,
+    "count_mode": "byte_proxy",
+    "elapsed_ms": 0.183,
+    "max_agent_wave": 1,
+    "peak_admitted_inflight_units": 954,
+    "input_admission_total": 1268,
+    "reported_input_total": null,
+    "reported_output_total": null,
+    "cached_input_total": null,
+    "cache_write_total": null,
+    "uncached_input_total": null,
+    "cache_hit_fraction": null,
+    "workflow_output_tokens_per_second": null
+  },
+  "unscoped": {
+    "answer": "Mock result: Task: Review architecture change impact and tests",
+    "selected_agents": [
+      "architecture",
+      "review"
+    ],
+    "skipped_agents": [],
+    "omitted_reports": [],
+    "budget": 16000,
+    "charged": 9171,
+    "over_budget": false,
+    "calls": [
+      {
+        "agent": "architecture",
+        "admitted_input": 2194,
+        "output_reservation": 256,
+        "reported_input": null,
+        "reported_output": null,
+        "cached_input": null,
+        "cache_write": null,
+        "first_visible_text_ms": null,
+        "visible_span_per_output_token_ms": null,
+        "finish_reason": null,
+        "charged": 2450,
+        "latency_ms": 0.005
+      },
+      {
+        "agent": "review",
+        "admitted_input": 5511,
+        "output_reservation": 256,
+        "reported_input": null,
+        "reported_output": null,
+        "cached_input": null,
+        "cache_write": null,
+        "first_visible_text_ms": null,
+        "visible_span_per_output_token_ms": null,
+        "finish_reason": null,
+        "charged": 5767,
+        "latency_ms": 0.008
+      },
+      {
+        "agent": "synthesis",
+        "admitted_input": 442,
+        "output_reservation": 512,
+        "reported_input": null,
+        "reported_output": null,
+        "cached_input": null,
+        "cache_write": null,
+        "first_visible_text_ms": null,
+        "visible_span_per_output_token_ms": null,
+        "finish_reason": null,
+        "charged": 954,
+        "latency_ms": 0.003
+      }
+    ],
+    "reports": {
+      "architecture": "Mock result: Task: Review architecture change impact and tests",
+      "review": "Mock result: Task: Review architecture change impact and tests"
+    },
+    "count_calls": 15,
+    "count_mode": "byte_proxy",
+    "elapsed_ms": 0.091,
+    "max_agent_wave": 1,
+    "peak_admitted_inflight_units": 5767,
+    "input_admission_total": 8147,
+    "reported_input_total": null,
+    "reported_output_total": null,
+    "cached_input_total": null,
+    "cache_write_total": null,
+    "uncached_input_total": null,
+    "cache_hit_fraction": null,
+    "workflow_output_tokens_per_second": null
+  }
+}

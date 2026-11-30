@@ -1,0 +1,8 @@
+{
+  "total_budget": 16000,
+  "synthesis_output": 512,
+  "agents": [
+    {"name": "architecture", "instruction": "Analyze module interfaces and dependencies.", "keywords": ["architecture", "dependency", "impact"], "scopes": ["architecture/"], "max_output": 256},
+    {"name": "review", "instruction": "Identify potential defects and propose verification steps.", "keywords": ["review", "test", "impact"], "scopes": ["implementation/"], "max_output": 256}
+  ]
+}
